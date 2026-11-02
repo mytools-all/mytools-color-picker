@@ -1,0 +1,40 @@
+{
+  "name": "@mytools-all/mytools-color-picker",
+  "version": "0.1.0",
+  "description": "屏幕取色器",
+  "type": "module",
+  "main": "index.html",
+  "license": "MIT",
+  "author": "MyTools Contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mytools-all/mytools-color-picker.git"
+  },
+  "homepage": "https://github.com/mytools-all/mytools-color-picker#readme",
+  "bugs": {
+    "url": "https://github.com/mytools-all/mytools-color-picker/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "files": [
+    "plugin.json",
+    "*.html",
+    "*.css",
+    "*.svg",
+    "*.png",
+    "vendor/",
+    "LICENSE",
+    "THIRD_PARTY.md",
+    "README.md",
+    "app.mjs",
+    "common.mjs",
+    "utils.mjs",
+    "*.js",
+    "*.LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}

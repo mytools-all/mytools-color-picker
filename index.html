@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>屏幕取色器</title>
+    <link rel="stylesheet" href="tool.css" />
+    <style></style>
+  </head>
+  <body>
+    <main>
+      <div class="toolbar">
+        <strong>屏幕取色器</strong><span class="spacer"></span
+        ><button id="theme">◐</button>
+      </div>
+      <div
+        class="content stack"
+        style="align-items: center; justify-content: center"
+      >
+        <div
+          id="color"
+          style="
+            width: 150px;
+            height: 150px;
+            border-radius: 16px;
+            background: #409eff;
+            box-shadow: 0 8px 30px #0002;
+          "
+        ></div>
+        <h2 id="hex">#409EFF</h2>
+        <span id="rgb" class="muted">RGB(64, 158, 255)</span>
+        <div class="row">
+          <button class="primary" id="pick">开始屏幕取色</button
+          ><button id="copy">复制颜色</button>
+          <button id="sample">延时读取光标颜色</button>
+        </div>
+        <span class="muted">移动鼠标查看放大镜，单击取色，Esc 取消</span>
+        <div class="row" id="history"></div>
+      </div>
+      <footer id="status" class="status" role="status"></footer>
+    </main>
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>

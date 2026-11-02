@@ -1,0 +1,26 @@
+{
+  "name": "mytools-color-picker",
+  "description": "屏幕取色器",
+  "apiVersion": 1,
+  "main": "index.html",
+  "pluginName": "屏幕取色器",
+  "version": "0.1.0",
+  "capabilities": [
+    "clipboard.write",
+    "storage.get",
+    "storage.set",
+    "screen.pickcolor"
+  ],
+  "features": [
+    {
+      "code": "pick",
+      "explain": "打开屏幕取色器",
+      "cmds": [
+        "取色",
+        "qs",
+        "colorpicker",
+        "屏幕取色"
+      ]
+    }
+  ]
+}
