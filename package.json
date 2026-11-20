@@ -1,6 +1,6 @@
 {
   "name": "@mytools-all/mytools-color-picker",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "屏幕取色器",
   "type": "module",
   "main": "index.html",
@@ -32,9 +32,13 @@
     "common.mjs",
     "utils.mjs",
     "*.js",
-    "*.LICENSE"
+    "*.LICENSE",
+    "screen-color.mjs"
   ],
   "scripts": {
     "test": "node --test"
+  },
+  "devDependencies": {
+    "happy-dom": "21.0.4"
   }
 }
