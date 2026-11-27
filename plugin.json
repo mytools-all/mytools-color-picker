@@ -4,7 +4,7 @@
   "apiVersion": 1,
   "main": "index.html",
   "pluginName": "屏幕取色器",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "capabilities": [
     "clipboard.write",
     "storage.get",
@@ -22,5 +22,8 @@
         "屏幕取色"
       ]
     }
-  ]
+  ],
+  "engines": {
+    "mytools": ">=0.2.0 <0.3.0"
+  }
 }
